@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Deposits>
+	<Deposit>
+		<Id>1</Id>
+		<Name>Стандартный депозит</Name>
+		<Rate>5.5</Rate>
+		<Capitalization>true</Capitalization>
+		<MinAmount>10000</MinAmount>
+	</Deposit>
+	<Deposit>
+		<Id>2</Id>
+		<Name>Премиум депозит</Name>
+		<Rate>7.2</Rate>
+		<Capitalization>false</Capitalization>
+		<MinAmount>50000</MinAmount>
+	</Deposit>
+	<Deposit>
+		<Id>3</Id>
+		<Name>Эконом депозит</Name>
+		<Rate>4.0</Rate>
+		<Capitalization>true</Capitalization>
+		<MinAmount>5000</MinAmount>
+	</Deposit>
+	<Deposit>
+		<Id>4</Id>
+		<Name>Вклад для бизнеса</Name>
+		<Rate>6.8</Rate>
+		<Capitalization>true</Capitalization>
+		<MinAmount>100000</MinAmount>
+	</Deposit>
+	<Deposit>
+		<Id>5</Id>
+		<Name>Сберегательный счет</Name>
+		<Rate>3.5</Rate>
+		<Capitalization>false</Capitalization>
+		<MinAmount>1000</MinAmount>
+	</Deposit>
+</Deposits>

@@ -1,0 +1,3 @@
+2025-11-10 02:26:59 - System.Exception: Ошибка загрузки XML: XML файл не найден: Data/deposits.xml
+   at ConsoleApp.Services.DepositService.LoadDepositsFromXml(String filePath) in C:\Users\Master-Chi\source\repos\ConsoleApp\Services\DepositService.cs:line 53
+   at ConsoleApp.Program.Main(String[] args) in C:\Users\Master-Chi\source\repos\ConsoleApp\Program.cs:line 26

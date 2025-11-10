@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DepositsReport>
+  <Deposit>
+    <Id>1</Id>
+    <Name>Стандартный депозит</Name>
+    <InterestRate>5.5</InterestRate>
+    <CurrentBalance>70959.863013698630136986301684</CurrentBalance>
+    <TotalIncome>959.8630136986301369863016840</TotalIncome>
+    <IsActive>true</IsActive>
+    <TransactionCount>3</TransactionCount>
+  </Deposit>
+  <Deposit>
+    <Id>2</Id>
+    <Name>Премиум депозит</Name>
+    <InterestRate>7.2</InterestRate>
+    <CurrentBalance>100000</CurrentBalance>
+    <TotalIncome>0</TotalIncome>
+    <IsActive>false</IsActive>
+    <TransactionCount>3</TransactionCount>
+  </Deposit>
+  <Deposit>
+    <Id>3</Id>
+    <Name>Эконом депозит</Name>
+    <InterestRate>4.0</InterestRate>
+    <CurrentBalance>0</CurrentBalance>
+    <TotalIncome>0</TotalIncome>
+    <IsActive>false</IsActive>
+    <TransactionCount>0</TransactionCount>
+  </Deposit>
+  <Deposit>
+    <Id>4</Id>
+    <Name>Вклад для бизнеса</Name>
+    <InterestRate>6.8</InterestRate>
+    <CurrentBalance>0</CurrentBalance>
+    <TotalIncome>0</TotalIncome>
+    <IsActive>false</IsActive>
+    <TransactionCount>0</TransactionCount>
+  </Deposit>
+  <Deposit>
+    <Id>5</Id>
+    <Name>Сберегательный счет</Name>
+    <InterestRate>3.5</InterestRate>
+    <CurrentBalance>0</CurrentBalance>
+    <TotalIncome>0</TotalIncome>
+    <IsActive>false</IsActive>
+    <TransactionCount>0</TransactionCount>
+  </Deposit>
+</DepositsReport>
