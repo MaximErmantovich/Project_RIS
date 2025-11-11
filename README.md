@@ -41,7 +41,9 @@ cd ConsoleApp
 **Альтернативный запуск через Visual Studio**
 Откройте ConsoleApp.sln
 Нажмите F5 или Ctrl + F5
+
 **📊 Пример входных данных (XML)**
+
 Файл Data/deposits.xml содержит тестовые данные:
 xml
 <?xml version="1.0" encoding="utf-8"?>
